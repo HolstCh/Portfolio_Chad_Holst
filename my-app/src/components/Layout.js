@@ -1,6 +1,7 @@
 import {Outlet, Link, useLocation} from "react-router-dom";
 import { CSSTransition, TransitionGroup } from "react-transition-group";
 import {useEffect, useState} from "react";
+import Footer from "./Footer";
 
 const Layout = () => {
     const location = useLocation();
@@ -43,6 +44,7 @@ const Layout = () => {
                 >
                 <div className="page">
                     <Outlet />
+                    <Footer />
                 </div>
                 </CSSTransition>
             </TransitionGroup>

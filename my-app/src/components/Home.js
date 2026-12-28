@@ -71,7 +71,7 @@ const Home = () => {
                 <h1 className="sm:text-4xl text-2xl font-medium title-font mb-4 text-black">
                     Skills
                 </h1>
-                <p className="projects-text lg:w-2/3 sm:text-xl mx-auto leading-relaxed text-base text-l text-center ext-gray-400">
+                <p className="projects-text lg:w-2/3 sm:text-xl mx-auto leading-relaxed text-base text-l text-center text-gray-400">
                     My past experiences have provided opportunities to learn the following technologies
                 </p>
             </div>
